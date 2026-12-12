@@ -46,3 +46,15 @@ let middleInitial: Character = "J"
 print(middleInitial)
 var remainingDistance: Double = 30
 print(remainingDistance)
+struct Car {
+    var type: String
+    var color: String
+    var year: Int
+}
+let car = Car(type: "Supra", color: "Orange", year: 1994)
+print(car.type, car.color, car.year)
+
+// Required Values
+var x: Int
+x = 10
+print(x)
