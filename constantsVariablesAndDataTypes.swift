@@ -17,5 +17,16 @@ print(playerTwoScore)
 playerOneScore = 200
 print(playerOneScore)
 
-// Naming Constants and Variables
-let pi = 3.14159
+// Data Types
+struct Person {
+    let firstName: String
+    let lastName: String
+    func sayHello() {
+        print("Hello there! My name is \(firstName) \(lastName).")
+        
+    }
+}
+let aPerson = Person(firstName: "Andre", lastName: "Lorico")
+let anotherPerson = Person(firstName: "Aileen", lastName: "Zeigen")
+aPerson.sayHello()
+anotherPerson.sayHello()
