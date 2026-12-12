@@ -36,3 +36,13 @@ let playerName = "Julian"
 var playerScore = 1000
 var gameOver = false
 // playerScore = playerName
+let number: Double = 3
+print(number)
+// String
+let firstName: String
+firstName = "Layne"
+print(firstName)
+let middleInitial: Character = "J"
+print(middleInitial)
+var remainingDistance: Double = 30
+print(remainingDistance)
