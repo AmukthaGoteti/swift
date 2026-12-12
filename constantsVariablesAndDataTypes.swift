@@ -30,3 +30,9 @@ let aPerson = Person(firstName: "Andre", lastName: "Lorico")
 let anotherPerson = Person(firstName: "Aileen", lastName: "Zeigen")
 aPerson.sayHello()
 anotherPerson.sayHello()
+
+// Type Safely
+let playerName = "Julian"
+var playerScore = 1000
+var gameOver = false
+// playerScore = playerName
